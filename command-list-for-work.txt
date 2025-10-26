@@ -1,0 +1,11 @@
+# 1. Start server & DB
+# (XAMPP start manually)
+
+# 2. Start Laravel
+php artisan serve
+
+# 3. Optional cache clear if needed
+php artisan config:clear
+php artisan cache:clear
+php artisan route:clear
+php artisan view:clear
